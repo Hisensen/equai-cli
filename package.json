@@ -1,0 +1,43 @@
+{
+  "name": "equai-cli",
+  "version": "0.1.0",
+  "description": "EQUAI 命令行与 MCP 工具：在 Codex、Claude Code 等 AI 助手里直接生成视频",
+  "keywords": [
+    "equai",
+    "ai-video",
+    "video-generation",
+    "mcp",
+    "codex",
+    "claude-code",
+    "cli"
+  ],
+  "homepage": "https://equai.vip",
+  "license": "MIT",
+  "author": "EQUAI <https://equai.vip>",
+  "type": "module",
+  "bin": {
+    "equai": "dist/cli.js",
+    "equai-cli": "dist/cli.js"
+  },
+  "files": [
+    "dist",
+    "skill",
+    "README.md"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "build": "tsc -p tsconfig.json && chmod +x dist/cli.js",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.20.5",
+    "typescript": "^7.0.2"
+  }
+}
