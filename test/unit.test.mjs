@@ -1,6 +1,6 @@
 // Offline checks: `npm test`. The full flow against a local equai-api is test/e2e_local.py.
 import assert from "node:assert/strict";
-import { mkdtempSync } from "node:fs";
+import { mkdtempSync, readFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 import { join } from "node:path";
 import { test } from "node:test";
@@ -97,4 +97,10 @@ test("second-batch input is checked before any request", async () => {
   await assert.rejects(apps.createMusic({ source: "song.ogg" }), { code: "INVALID_INPUT" });
   await assert.rejects(apps.createEnhance({ video: "a.mp4", mode: "desub", detail: "1080p" }), /细节增强/);
   await assert.rejects(apps.createEnhance({ video: "a.mp4", preset: "vivid" }), { code: "INVALID_INPUT" });
+});
+
+test("the version the tool reports matches package.json", async () => {
+  const { VERSION } = await import("../dist/version.js");
+  const { version } = JSON.parse(readFileSync(new URL("../package.json", import.meta.url), "utf8"));
+  assert.equal(VERSION, version);
 });

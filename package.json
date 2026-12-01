@@ -1,6 +1,6 @@
 {
   "name": "equai-cli",
-  "version": "0.1.1",
+  "version": "0.1.2",
   "description": "EQUAI 命令行与 MCP 工具：在 Codex、Claude Code 等 AI 助手里直接生成视频",
   "keywords": [
     "equai",
