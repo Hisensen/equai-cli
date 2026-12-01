@@ -1,4 +1,4 @@
-// Every failure carries a stable code and, where the person can fix it, the next step (usually a page on equai.vip).
+// Every failure carries a stable code and, where the person can fix it, the next step (usually a page on equai.top).
 import { links } from "./regions.js";
 
 export type ErrorCode =

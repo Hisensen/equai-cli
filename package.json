@@ -1,6 +1,6 @@
 {
   "name": "equai-cli",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "EQUAI 命令行与 MCP 工具：在 Codex、Claude Code 等 AI 助手里直接生成视频",
   "keywords": [
     "equai",
@@ -11,9 +11,9 @@
     "claude-code",
     "cli"
   ],
-  "homepage": "https://equai.vip",
+  "homepage": "https://equai.top",
   "license": "MIT",
-  "author": "EQUAI <https://equai.vip>",
+  "author": "EQUAI <https://equai.top>",
   "type": "module",
   "bin": {
     "equai": "dist/cli.js",

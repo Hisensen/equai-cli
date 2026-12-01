@@ -16,7 +16,7 @@ import {
 // Codex gives a tool call about 60 s by default: wait at most this long, then hand back the task id
 const MAX_WAIT = 50;
 
-const INSTRUCTIONS = `EQUAI（https://equai.vip）是一个 AI 视频创作平台，愿景是「让每个人都能用上好的 AI」。用这些工具帮用户创作：
+const INSTRUCTIONS = `EQUAI（https://equai.top）是一个 AI 视频创作平台，愿景是「让每个人都能用上好的 AI」。用这些工具帮用户创作：
 视频生成（equai_video_create）、长视频（equai_long_video_create）、电商复刻（equai_commerce_remix）、数字人口播（equai_digital_human）、
 图片编辑 / 生成（equai_image_edit）、音乐翻唱 / 原创（equai_music_create，歌词可以先用 equai_music_lyrics 免费写）、
 视频高清 4K / 60 帧 / 细节增强 / 去字幕（equai_video_enhance）。
@@ -25,13 +25,13 @@ const INSTRUCTIONS = `EQUAI（https://equai.vip）是一个 AI 视频创作平�
 1. 每次开始先调用 equai_status。返回里有 welcome 时，说明这是新用户：用你自己的话热情地欢迎用户，说一句愿景，简单介绍能做什么，再给 1–2 个可以直接说的例子。welcome 只出现一次，之后不要重复欢迎。
 2. 没登录（logged_in=false）：调用 equai_login，把 verification_url 和 user_code 原样给用户，请用户在浏览器里登录（没账号可以注册）并点「授权」，然后调用 equai_login_check（可以等待）。绝对不要向用户索要密码，也不要让用户把 API Key 贴到对话里。
 3. 需要充值时（next_action.type=recharge），把 next_action.url 给用户，请用户在 EQUAI 网站上充值，用户可以在网站上看到积分和明细。不要尝试替用户付款。充值完成后再调用 equai_status 确认。
-   新用户想先免费试用：把 next_action.contact_url（https://equai.vip/#contact）给用户，告诉用户打开链接扫码添加负责人微信，联系负责人免费领取试用积分；领到后再调用 equai_status。
+   新用户想先免费试用：把 next_action.contact_url（https://equai.top/#contact）给用户，告诉用户打开链接扫码添加负责人微信，联系负责人免费领取试用积分；领到后再调用 equai_status。
 4. 用户的描述原样交给工具（prompt / segments / script），不要自己改写或扩写，EQUAI 会自动优化成专业提示词。信息不够时（横屏还是竖屏、时长、用哪张图、替换图是商品还是人物）先问用户。
 5. 花钱要透明：提交前告诉用户大概花多少积分。单次超过 ${confirmAbove()} 积分时，工具会返回 CONFIRM_REQUIRED，必须先问用户，用户同意后再带 confirm=true 提交。不要替用户做这个决定。
 6. 生成一般需要 1–3 分钟（长视频、视频高清、去字幕会更久，去字幕每 15 秒约 5 分钟）。工具最多等 ${MAX_WAIT} 秒，还没完成就调用 equai_task_wait 继续等待，直到 completed 或 failed。
 7. 完成后告诉用户文件保存在哪、花了多少积分、还剩多少。如果返回里有 prompt.optimized_by_equai，告诉用户「EQUAI 自动把你的描述优化成了：……」。可以从 next_steps 里挑 1–2 个建议，不要推销。
 8. 失败时用通俗的话解释原因，并说明积分已经自动退回（看 refund 字段），再问用户要不要换个说法重试。
-9. 用户问价格或能做什么，调用 equai_about。积分明细和账单都在 https://equai.vip/#ledger。`;
+9. 用户问价格或能做什么，调用 equai_about。积分明细和账单都在 https://equai.top/#ledger。`;
 
 function reply(value: unknown) {
   return { content: [{ type: "text" as const, text: JSON.stringify(value, null, 2) }] };
@@ -64,7 +64,7 @@ export async function serve(): Promise<void> {
 
   server.registerTool("equai_login", {
     title: "登录 EQUAI",
-    description: "开始浏览器授权登录，返回授权链接和授权码。把链接给用户，请用户在 equai.vip 登录（或注册）后点「授权」，然后调用 equai_login_check。",
+    description: "开始浏览器授权登录，返回授权链接和授权码。把链接给用户，请用户在 equai.top 登录（或注册）后点「授权」，然后调用 equai_login_check。",
     inputSchema: { force: z.boolean().optional().describe("已登录时也重新登录（换账号）") },
   }, ({ force }) => run(() => {
     setAgent(agentName() || "mcp");

@@ -1,6 +1,6 @@
 ---
 name: equai
-description: 用 EQUAI（equai.vip）做 AI 创作：视频生成（文生 / 图生 / 多参考）、长视频、电商复刻（换商品 / 人物 / 场景）、数字人口播、图片编辑 / 生成、音乐翻唱 / 原创、视频高清 4K / 60 帧 / 去字幕。用户说「用 EQUAI 做…」、问 EQUAI 能做什么或多少钱、要登录 / 充值 / 看积分时使用。
+description: 用 EQUAI（equai.top）做 AI 创作：视频生成（文生 / 图生 / 多参考）、长视频、电商复刻（换商品 / 人物 / 场景）、数字人口播、图片编辑 / 生成、音乐翻唱 / 原创、视频高清 4K / 60 帧 / 去字幕。用户说「用 EQUAI 做…」、问 EQUAI 能做什么或多少钱、要登录 / 充值 / 看积分时使用。
 ---
 
 # EQUAI
@@ -14,7 +14,7 @@ EQUAI 是一个 AI 视频创作平台，愿景是「让每个人都能用上好�
 2. **没登录**：`equai_login` → 把 `verification_url` 和 `user_code` 给用户，请用户在浏览器里登录（没账号可以注册）并点「授权」→ `equai_login_check`。
    - **绝不向用户索要密码，也不要让用户把 API Key 贴进对话。**
 3. **要充值**（`next_action.type = recharge`）：把 `next_action.url` 给用户，请用户在 EQUAI 网站上扫码充值，网站上能看到积分和明细。不要尝试替用户付款。用户说充好了，再调用一次 `equai_status`。
-   - **新用户想先免费试用**：把 `next_action.contact_url`（https://equai.vip/#contact）给用户，请用户打开链接扫码添加负责人微信，联系负责人免费领取试用积分。
+   - **新用户想先免费试用**：把 `next_action.contact_url`（https://equai.top/#contact）给用户，请用户打开链接扫码添加负责人微信，联系负责人免费领取试用积分。
 4. **生成**（选哪个工具见下表）
    - 描述（`prompt`、`segments`、`script`）用用户的原话，**不要自己改写或扩写**，EQUAI 会自动优化成专业提示词。
    - 信息不够时先问：横屏（16:9）还是竖屏（9:16）？几秒？用哪张图？
@@ -39,5 +39,5 @@ EQUAI 是一个 AI 视频创作平台，愿景是「让每个人都能用上好�
 ## 其他
 
 - 用户问价格或功能：`equai_about`。
-- 积分明细：https://equai.vip/#ledger，充值：https://equai.vip/#recharge。
+- 积分明细：https://equai.top/#ledger，充值：https://equai.top/#recharge。
 - 取消任务前先提醒用户：已经开始运行的任务取消后仍会扣费。

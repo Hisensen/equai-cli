@@ -1,13 +1,13 @@
-// API 线路：国内 / 海外是同一套服务（Key、积分、任务通用）。第一次使用时同时探测两条线路，谁先通用谁，
-// 结果缓存 24 小时；当前线路连不上时 client.ts 会自动换另一条。网站统一是 equai.vip。
+// API 线路：国内 / 备用是同一套服务（Key、积分、任务通用）。第一次使用时同时探测两条线路，谁先通用谁，
+// 结果缓存 24 小时；当前线路连不上时 client.ts 会自动换另一条。两条都直连广州（国内 api.a805k6.cn、备用 equai.top），网站统一是 equai.top。
 import { load, update, type Region } from "./config.js";
 
 export const REGIONS: Record<Region, string> = {
   cn: "https://api.a805k6.cn",
-  global: "https://equai.vip",
+  global: "https://equai.top",
 };
-export const REGION_LABEL: Record<Region, string> = { cn: "国内", global: "海外" };
-export const SITE = (process.env.EQUAI_SITE_URL || "https://equai.vip").replace(/\/$/, "");
+export const REGION_LABEL: Record<Region, string> = { cn: "国内", global: "备用" };
+export const SITE = (process.env.EQUAI_SITE_URL || "https://equai.top").replace(/\/$/, "");
 
 const CACHE_MS = 24 * 3600 * 1000;
 const PROBE_TIMEOUT_MS = 5000;

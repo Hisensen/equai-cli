@@ -1,4 +1,4 @@
-// 账户：登录（浏览器授权）、状态、欢迎语、产品介绍和价格。登录、充值、看积分都在 equai.vip 网站上完成。
+// 账户：登录（浏览器授权）、状态、欢迎语、产品介绍和价格。登录、充值、看积分都在 equai.top 网站上完成。
 import { hostname } from "node:os";
 import { request } from "./client.js";
 import { apiKey, load, readCache, update, writeCache } from "./config.js";

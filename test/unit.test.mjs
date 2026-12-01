@@ -13,16 +13,16 @@ const { suggestTopUp, links } = await import("../dist/regions.js");
 const { confirmAbove, createVideo } = await import("../dist/video.js");
 const { referenceField } = await import("../dist/upload.js");
 
-test("HTTP errors become stable codes with the next step on equai.vip", () => {
+test("HTTP errors become stable codes with the next step on equai.top", () => {
   assert.equal(fromResponse(401, { detail: "x" }, false).code, "NOT_LOGGED_IN");
   assert.equal(fromResponse(401, { detail: "x" }, true).code, "KEY_INVALID");
   const poor = fromResponse(402, { detail: "积分不足" }, true);
   assert.equal(poor.code, "INSUFFICIENT_BALANCE");
-  assert.match(poor.nextAction.url, /^https:\/\/equai\.vip\/#recharge/);
+  assert.match(poor.nextAction.url, /^https:\/\/equai\.top\/#recharge/);
   const pending = fromResponse(403, { detail: "账户未启用或已暂停" }, true);
   assert.equal(pending.code, "ACCOUNT_PENDING");
   assert.match(pending.nextAction.message, /联系负责人免费领取试用积分/);
-  assert.equal(pending.nextAction.contact_url, "https://equai.vip/#contact");
+  assert.equal(pending.nextAction.contact_url, "https://equai.top/#contact");
   assert.equal(fromResponse(422, { detail: [{ msg: "duration 只能是 5–15 秒之间的整数" }] }, true).message, "duration 只能是 5–15 秒之间的整数");
 });
 
@@ -30,7 +30,7 @@ test("top-up suggestions round up to a sensible amount", () => {
   assert.equal(suggestTopUp(1), 10);
   assert.equal(suggestTopUp(12), 20);
   assert.equal(suggestTopUp(4200), 5000);
-  assert.equal(links.recharge(20), "https://equai.vip/#recharge?points=20");
+  assert.equal(links.recharge(20), "https://equai.top/#recharge?points=20");
 });
 
 test("spending above 5 points needs confirmation unless configured", () => {

@@ -2,7 +2,7 @@
 
 **EQUAI 命令行与 MCP 工具：让每个人都能用上好的 AI。**
 
-在 Codex、Claude Code 等 AI 助手里，直接说「用 EQUAI 把 cover.png 做成一个 5 秒的视频」就能创作：视频生成、长视频、电商复刻、数字人、图片编辑、音乐、视频高清 / 去字幕。登录、充值和积分明细都在 [equai.vip](https://equai.vip) 上完成。
+在 Codex、Claude Code 等 AI 助手里，直接说「用 EQUAI 把 cover.png 做成一个 5 秒的视频」就能创作：视频生成、长视频、电商复刻、数字人、图片编辑、音乐、视频高清 / 去字幕。登录、充值和积分明细都在 [equai.top](https://equai.top) 上完成。
 
 ## 一键安装
 
@@ -47,14 +47,14 @@ npx equai-cli task list
 
 ## 计费
 
-- 新用户想先免费试用：打开 [equai.vip/#contact](https://equai.vip/#contact) 联系负责人，免费领取试用积分
+- 新用户想先免费试用：打开 [equai.top/#contact](https://equai.top/#contact) 联系负责人，免费领取试用积分
 - 1 元 = 1 积分，按次计费，生成失败自动全额退回
 - 单次超过 5 积分时，助手会先征得你的同意（`EQUAI_CONFIRM_ABOVE` 可以调整）
 - 最新价格：`npx equai-cli about`
 
 ## 线路
 
-国内和海外各有一条 API 线路，第一次使用时自动测速选择，连不上会自动切换。也可以手动指定：`EQUAI_REGION=cn` 或 `EQUAI_REGION=global`。
+有两条 API 线路（国内 api.a805k6.cn、备用 equai.top，都直连广州），第一次使用时自动测速选择，连不上会自动切换。也可以手动指定：`EQUAI_REGION=cn` 或 `EQUAI_REGION=global`。
 
 ## 环境变量
 

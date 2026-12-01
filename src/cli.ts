@@ -15,7 +15,7 @@ import {
   type RemixRole,
 } from "./apps.js";
 
-const HELP = `EQUAI 命令行 ${VERSION} · 让每个人都能用上好的 AI · https://equai.vip
+const HELP = `EQUAI 命令行 ${VERSION} · 让每个人都能用上好的 AI · https://equai.top
 
   equai status                       登录状态、积分余额、还能做几条视频
   equai login                        在浏览器里登录并授权（密码只在网站上输入）
@@ -194,7 +194,7 @@ async function main(): Promise<void> {
         for (const feature of s.features) say(`• ${feature.name}：${feature.description}${feature.access === "web" ? "（网站）" : ""}`);
         say("\n价格（1 元 = 1 积分，失败全额退回）");
         for (const row of s.pricing) say(`  ${row.feature} ${row.option}：${row.points} 积分 / ${row.unit}`);
-        say(`\n网站：${s.links?.site || "https://equai.vip"}`);
+        say(`\n网站：${s.links?.site || "https://equai.top"}`);
       });
     }
     case "video": {
