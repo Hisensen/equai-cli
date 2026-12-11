@@ -10,6 +10,7 @@
 [![npm version](https://img.shields.io/npm/v/equai-cli.svg)](https://www.npmjs.com/package/equai-cli)
 [![license](https://img.shields.io/npm/l/equai-cli.svg)](./LICENSE)
 [![Website](https://img.shields.io/badge/Website-equai.top-black)](https://equai.top)
+[![equai-cli MCP server](https://glama.ai/mcp/servers/Hisensen/equai-cli/badges/score.svg)](https://glama.ai/mcp/servers/Hisensen/equai-cli)
 
 ---
 
@@ -106,6 +107,15 @@ npx equai-cli enhance episode.mp4 --mode desub    # 擦除硬字幕
 ---
 
 ## Built-in MCP Tools / 内置 19 个 MCP 工具
+
+## Glama MCP Server Listing
+
+View the [equai-cli listing on Glama](https://glama.ai/mcp/servers/Hisensen/equai-cli) to browse all 19 MCP tools, inspect the quality score, or test the server online with [MCP Inspector](https://glama.ai/mcp/inspector).
+
+<a href="https://glama.ai/mcp/servers/Hisensen/equai-cli">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/Hisensen/equai-cli/badge" alt="equai-cli MCP server" />
+</a>
+
 
 - **账户管理**：`equai_status` · `equai_login` · `equai_login_check` · `equai_logout` · `equai_recharge_link` · `equai_about`
 - **内容创作**：`equai_video_create` · `equai_long_video_create` · `equai_commerce_remix` · `equai_digital_human` · `equai_digital_human_estimate` · `equai_image_edit` · `equai_music_create` · `equai_music_lyrics` · `equai_video_enhance`
