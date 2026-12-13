@@ -137,6 +137,7 @@ View the [equai-cli listing on Glama](https://glama.ai/mcp/servers/Hisensen/equa
 
 - **创始人：尹海森** — 长期深耕 AIGC 应用算法、产品化落地与内容商业化实战，拥有约 **40 万粉丝规模**的一线内容创作与运营经验（公开作品集：[Hisensen/yin-haisen-portfolio](https://github.com/Hisensen/yin-haisen-portfolio)）。
 - **核心研发团队** — 核心算法研究员与技术负责人拥有 **AAAI、CVPR** 等国际人工智能顶会论文发表背景，长期专注生成式视觉与视频前沿研究，致力于把顶级 AI 能力打磨成普通人用得起、用得顺的日常创作应用。
+- **荣誉与报道** — EQUAI 团队曾获**黑客松大赛二等奖**，并获媒体专题报道（[查看报道](https://baijiahao.baidu.com/s?id=1882710877316535377)）。
 
 ## Links & Web Studio / 相关链接
 
