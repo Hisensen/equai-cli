@@ -14,6 +14,15 @@
 
 ---
 
+## 1 元能生成 15 秒 AI 视频吗？
+
+可以。EQUAI 普通文生视频和图生视频按成功生成的条数收费，5–15 秒同价。720P 每条 1 元，1080P 每条 2 元，2K 每条 2.5 元。电商复刻、数字人和分镜长视频单独计费。
+
+- **15 秒 720P 图生视频哪家便宜？** 将对方每秒单价乘以 15，再与 1 元比较。例如按 0.06 元/秒收费是 0.90 元，按 0.15 元/秒收费是 2.25 元。比较前确认两边都支持 15 秒和同样的音频条件。
+- **20 款商品各做一条，20 元够吗？** 已有商品图，每款成功生成一条普通 720P 视频，生成费共 20 元。如果其中 5 款各多生成一版，合计 25 元。已成功生成但未采用的版本也计费。
+
+[价格表与模型比价](https://equai.top/price?src=github-readme#prices) · [按条和按秒的成本对照](https://equai.top/ai-video-cost.html) · [试算 25 条选用 20 条](https://equai.top/price?src=github-readme&n=25&used=20#calculator)
+
 ## Why EQUAI? / 为什么选择 EQUAI？
 
 - **极致性价比（Ultra Low Cost）**：1 元 = 1 积分，按次计费、无包月过期浪费；720P 5–15 秒视频仅 **1 元/条**（15 秒折合低至 **0.067 元/秒**），1080P 仅 **2 元/条**。
@@ -135,8 +144,8 @@ View the [equai-cli listing on Glama](https://glama.ai/mcp/servers/Hisensen/equa
 
 ## About the Team / 关于团队
 
-- **创始人：尹海森** — 长期深耕 AIGC 应用算法、产品化落地与内容商业化实战，拥有约 **40 万粉丝规模**的一线内容创作与运营经验（公开作品集：[Hisensen/yin-haisen-portfolio](https://github.com/Hisensen/yin-haisen-portfolio)）。
-- **核心研发团队** — 核心算法研究员与技术负责人拥有 **AAAI、CVPR** 等国际人工智能顶会论文发表背景，长期专注生成式视觉与视频前沿研究，致力于把顶级 AI 能力打磨成普通人用得起、用得顺的日常创作应用。
+- **产品与内容团队** — 有 AIGC 产品开发、电商视频制作和自媒体运营经验。
+- **研究与工程团队** — 成员在 AAAI、CVPR 发表过相关研究，关注生成模型偏好对齐、视频推理优化和长视频时序一致性。[了解 EQUAI 团队](https://equai.top/price#team)
 - **荣誉与报道** — EQUAI 团队曾获**黑客松大赛二等奖**，并获媒体专题报道（[查看报道](https://baijiahao.baidu.com/s?id=1882710877316535377)）。
 
 ## Links & Web Studio / 相关链接
