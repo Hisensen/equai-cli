@@ -7,6 +7,8 @@
 > **No monthly subscription traps. 1 CNY = 1 Credit. Automatic full refund on failed generations.**
 > 720P AI video (5–15s) starts at **1 CNY (~$0.14) per clip** (as low as **0.07 CNY/sec**).
 
+[![Indexed on TensorBlock MCP Index](https://mcp-index.tensorblock.co/v1/servers/github-hisensen-equai-cli-5516badf/badge.svg)](https://www.tensorblock.co/mcp/servers/github-hisensen-equai-cli-5516badf)
+
 [![npm version](https://img.shields.io/npm/v/equai-cli.svg)](https://www.npmjs.com/package/equai-cli)
 [![license](https://img.shields.io/npm/l/equai-cli.svg)](./LICENSE)
 [![Website](https://img.shields.io/badge/Website-equai.top-black)](https://equai.top)
